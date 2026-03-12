@@ -1,0 +1,4 @@
+Linux-GetMachineCode     		->		e852582ddfc62f4e546b451d703c72ac
+Win-GetMachineCode.exe		->		26c4311ce69edbdba9ce6415aafa2819
+申请使用华泽安全个人自研的扫描管理系统等工具需要使用机器码，请使用对应的系统运行对应的程序，同一个产品，一台机器只能使用一个License
+申请试用联系QQ：506678702
